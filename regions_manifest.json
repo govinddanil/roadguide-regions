@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "regions": [
+    {
+      "id": "frankfurt-test",
+      "name": "Frankfurt & Rhine-Main (Test)",
+      "version": "1.0",
+      "sizeMb": 0.03,
+      "downloadUrl": "https://github.com/govinddanil/roadguide-regions/releases/download/region-frankfurt-test-v1.0/frankfurt-test.db",
+      "checksumMd5": "6ca165cfdca3ae841ec1324eee9df11d"
+    }
+  ]
+}
